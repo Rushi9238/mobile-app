@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
 import { useRouter } from 'expo-router';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
-import { useAppSelector } from '../store/hooks';
-import { colors } from '../constants/colors';
+import { useAppSelector } from './store/hooks';
+import { colors } from './constants/colors';
 
 export default function Index() {
   const router = useRouter();
