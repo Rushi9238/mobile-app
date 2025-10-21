@@ -11,9 +11,9 @@ import {
   Platform,
   Alert,
 } from 'react-native';
-import { useAppDispatch, useAppSelector } from '../../store/hooks';
-import { addAgent, updateAgent, deleteAgent } from '../../store/slices/agentsSlice';
-import { colors } from '../../constants/colors';
+import { useAppDispatch, useAppSelector } from '../store/hooks';
+import { addAgent, updateAgent, deleteAgent } from '../store/slices/agentsSlice';
+import { colors } from '../constants/colors';
 import { Ionicons } from '@expo/vector-icons';
 
 export default function AdminAgents() {

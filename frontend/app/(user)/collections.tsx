@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
-import { useAppSelector } from '../../store/hooks';
-import { colors } from '../../constants/colors';
+import { useAppSelector } from '../store/hooks';
+import { colors } from '../constants/colors';
 import { format } from 'date-fns';
 import { Ionicons } from '@expo/vector-icons';
 

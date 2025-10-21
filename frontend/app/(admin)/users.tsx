@@ -1,8 +1,8 @@
 import React from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
-import { useAppDispatch, useAppSelector } from '../../store/hooks';
-import { assignAgent } from '../../store/slices/usersSlice';
-import { colors } from '../../constants/colors';
+import { useAppDispatch, useAppSelector } from '../store/hooks';
+import { assignAgent } from '../store/slices/usersSlice';
+import { colors } from '../constants/colors';
 import { Ionicons } from '@expo/vector-icons';
 import { Picker } from '@react-native-picker/picker';
 

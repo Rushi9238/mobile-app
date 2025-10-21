@@ -11,10 +11,10 @@ import {
   Alert,
 } from 'react-native';
 import { useRouter } from 'expo-router';
-import { useAppDispatch } from '../../store/hooks';
-import { addUser } from '../../store/slices/usersSlice';
-import { login } from '../../store/slices/authSlice';
-import { colors } from '../../constants/colors';
+import { useAppDispatch } from '../store/hooks';
+import { addUser } from '../store/slices/usersSlice';
+import { login } from '../store/slices/authSlice';
+import { colors } from '../constants/colors';
 import { Ionicons } from '@expo/vector-icons';
 import { Picker } from '@react-native-picker/picker';
 

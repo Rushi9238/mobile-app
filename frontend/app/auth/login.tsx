@@ -11,9 +11,9 @@ import {
   Alert,
 } from 'react-native';
 import { useRouter } from 'expo-router';
-import { useAppDispatch, useAppSelector } from '../../store/hooks';
-import { login } from '../../store/slices/authSlice';
-import { colors } from '../../constants/colors';
+import { useAppDispatch, useAppSelector } from '../store/hooks';
+import { login } from '../store/slices/authSlice';
+import { colors } from '../constants/colors';
 import { Ionicons } from '@expo/vector-icons';
 
 export default function Login() {

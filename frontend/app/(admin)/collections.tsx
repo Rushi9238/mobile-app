@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Alert } from 'react-native';
-import { useAppDispatch, useAppSelector } from '../../store/hooks';
-import { updateCollectionStatus } from '../../store/slices/collectionsSlice';
-import { updateUserBalance } from '../../store/slices/usersSlice';
-import { colors } from '../../constants/colors';
+import { useAppDispatch, useAppSelector } from '../store/hooks';
+import { updateCollectionStatus } from '../store/slices/collectionsSlice';
+import { updateUserBalance } from '../store/slices/usersSlice';
+import { colors } from '../constants/colors';
 import { format } from 'date-fns';
 import { Ionicons } from '@expo/vector-icons';
 

@@ -10,9 +10,9 @@ import {
   Platform,
   Alert,
 } from 'react-native';
-import { useAppDispatch, useAppSelector } from '../../store/hooks';
-import { addCollection } from '../../store/slices/collectionsSlice';
-import { colors } from '../../constants/colors';
+import { useAppDispatch, useAppSelector } from '../store/hooks';
+import { addCollection } from '../store/slices/collectionsSlice';
+import { colors } from '../constants/colors';
 import { Ionicons } from '@expo/vector-icons';
 import { format } from 'date-fns';
 import { Picker } from '@react-native-picker/picker';
